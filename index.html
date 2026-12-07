@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="pt" data-lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tasca das Tias — Angra do Heroísmo · Tradição &amp; Contemporaneidade</title>
+  <meta name="description" content="Tasca das Tias em Angra do Heroísmo, Ilha Terceira, Açores. Cozinha açoriana de raiz com alma de tasca contemporânea: bife de atum, alcatra regional em barro, petiscos e vinhos vulcânicos." />
+
+  <!-- Modern Bistro Typography: Fraunces (display serif) + Manrope (sans) + IBM Plex Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400;1,9..144,500&family=Manrope:wght@300;400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Top Utility / Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <!-- Brand / Custom Logo Slot -->
+      <a href="#top" class="brand-link" aria-label="Tasca das Tias">
+        <div class="brand-logo-wrap" id="headerLogoContainer">
+          <!-- Default Minimal Architectural Wordmark (Replaced when user uploads logo) -->
+          <div class="brand-wordmark" id="defaultBrandMark">
+            <span class="brand-overline">ANGRA DO HEROÍSMO · EST. 2014</span>
+            <span class="brand-title">TASCA <em>das</em> TIAS</span>
+          </div>
+          <img id="customLogoImg" class="custom-logo-img hidden" alt="Tasca das Tias Logo" />
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="main-nav" aria-label="Principal">
+        <a href="#filosofia" class="nav-link" data-i18n="nav_philosophy">Filosofia</a>
+        <a href="#carta" class="nav-link" data-i18n="nav_menu">A Carta</a>
+        <a href="#galeria" class="nav-link" data-i18n="nav_gallery">Mesa &amp; Sala</a>
+        <a href="#elogios" class="nav-link" data-i18n="nav_reviews">Elogios</a>
+        <a href="#reservas" class="nav-link" data-i18n="nav_visit">Visite-nos</a>
+        <a href="#" class="nav-link customization-trigger" id="customizationTrigger" data-i18n="nav_customization" style="display: none;">Personalização</a>
+      </nav>
+
+      <!-- Controls: Language Switcher + Media Mask Trigger + Reservation -->
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button type="button" class="lang-btn is-active" data-set-lang="pt">PT</button>
+          <span class="lang-sep">/</span>
+          <button type="button" class="lang-btn" data-set-lang="en">EN</button>
+        </div>
+
+        <button type="button" class="btn btn-ghost-sm studio-trigger" id="openStudioBtn" data-i18n="btn_studio" title="Inserir fotos e logótipo">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="3" />
+            <circle cx="8.5" cy="8.5" r="1.5" />
+            <polyline points="21 15 16 10 5 21" />
+          </svg>
+          <span>Fotos &amp; Logo</span>
+        </button>
+
+        <a href="tel:+351295628062" class="btn btn-primary-sm" data-i18n="btn_reserve">Reservar</a>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+        <div class="mobile-drawer-inner">
+          <a href="#filosofia" class="mobile-nav-link" data-i18n="nav_philosophy">Filosofia</a>
+          <a href="#carta" class="mobile-nav-link" data-i18n="nav_menu">A Carta</a>
+          <a href="#galeria" class="mobile-nav-link" data-i18n="nav_gallery">Mesa &amp; Sala</a>
+          <a href="#elogios" class="mobile-nav-link" data-i18n="nav_reviews">Elogios</a>
+          <a href="#reservas" class="mobile-nav-link" data-i18n="nav_visit">Visite-nos</a>
+          <a href="#" class="mobile-nav-link customization-trigger" id="customizationTriggerMobile" data-i18n="nav_customization" style="display: none;">Personalização</a>
+          <div class="mobile-drawer-footer">
+          <button type="button" class="btn btn-outline w-full studio-trigger" id="openStudioBtnMobile" data-i18n="btn_studio_full">
+            Inserir Fotos &amp; Logótipo
+          </button>
+          <a href="tel:+351295628062" class="btn btn-primary w-full" data-i18n="btn_call_reserve">
+            Reservar Mesa · +351 295 628 062
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="meta-line">
+            <span class="mono-tag">RUA DE SÃO JOÃO, 117</span>
+            <span class="meta-divider"></span>
+            <span class="mono-tag" data-i18n="hero_island">ILHA TERCEIRA · AÇORES</span>
+          </div>
+
+          <h1 class="hero-title" data-i18n="hero_title">
+            Tradição açoriana,<br />
+            <em>alma de tasca contemporânea.</em>
+          </h1>
+
+          <p class="hero-lead" data-i18n="hero_lead">
+            Desde 2014 no coração histórico de Angra do Heroísmo. Celebramos o receituário insular com o rigor, a leveza e a elegância das tascas de autor — entre a alcatra em barro, o atum do Atlântico e os vinhos vulcânicos.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#carta" class="btn btn-primary" data-i18n="hero_cta_menu">Explorar a Carta</a>
+            <a href="tel:+351295628062" class="btn btn-outline" data-i18n="hero_cta_book">Reservar · +351 295 628 062</a>
+          </div>
+
+          <div class="hero-facts">
+            <div class="fact-item">
+              <span class="fact-label" data-i18n="fact_hours_label">HORÁRIO DIÁRIO</span>
+              <span class="fact-value" data-i18n="fact_hours_val">Seg – Dom · 12:00 – 00:00</span>
+            </div>
+            <div class="fact-item">
+              <span class="fact-label" data-i18n="fact_awards_label">DISTINÇÕES</span>
+              <span class="fact-value" data-i18n="fact_awards_val">Guía Repsol · Petit Futé 2026</span>
+            </div>
+            <div class="fact-item">
+              <span class="fact-label" data-i18n="fact_rating_label">CLASSIFICAÇÃO</span>
+              <span class="fact-value">4.9 / 5 Restaurant Guru</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <figure class="editorial-frame frame-portrait" data-media-slot="hero">
+            <img src="assets/hero-interior.jpg" alt="Interior da Tasca das Tias com retratos históricos de Angra do Heroísmo" data-slot-img="hero" />
+            <button type="button" class="frame-edit-overlay" data-open-slot="hero" aria-label="Alterar fotografia principal">
+              <span data-i18n="edit_photo_hint">Alterar Foto</span>
+            </button>
+            <figcaption class="frame-caption">
+              <span class="caption-index">01</span>
+              <span data-slot-caption="hero" data-i18n="caption_hero">A sala intimista, entre pedra calcária, madeira e retratos da memória terceirense.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- PHILOSOPHY / MANIFESTO SECTION -->
+    <section class="philosophy-section" id="filosofia">
+      <div class="container philosophy-grid">
+        <div class="philosophy-media">
+          <figure class="editorial-frame frame-portrait" data-media-slot="philosophy">
+            <img src="assets/vinhos-petiscos.jpg" alt="Vinhos vulcânicos dos Açores e petiscos tradicionais no balcão" data-slot-img="philosophy" />
+            <button type="button" class="frame-edit-overlay" data-open-slot="philosophy" aria-label="Alterar fotografia da filosofia">
+              <span data-i18n="edit_photo_hint">Alterar Foto</span>
+            </button>
+            <figcaption class="frame-caption">
+              <span class="caption-index">02</span>
+              <span data-slot-caption="philosophy" data-i18n="caption_philosophy">Vinhos vulcânicos do Pico e da Graciosa em harmonia com petiscos atlânticos.</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="philosophy-content">
+          <span class="section-eyebrow" data-i18n="phil_eyebrow">01 · FILOSOFIA</span>
+          <h2 class="section-title" data-i18n="phil_title">
+            Onde a raiz da ilha encontra a vanguarda da tasca portuguesa.
+          </h2>
+
+          <div class="prose-columns">
+            <p data-i18n="phil_p1">
+              Inspirada no renascimento gastronómico das tascas gourmet de Lisboa, a Tasca das Tias nasceu para honrar a cozinha da Terceira sem a prender ao passado. Aqui, o tempo lento da tradição convive com a precisão contemporânea no ponto de cozedura, no empratamento limpo e na seleção criteriosa da matéria-prima.
+            </p>
+            <p data-i18n="phil_p2">
+              Nas paredes, grandes fotografias antigas recordam as gentes que fizeram a história de Angra do Heroísmo; na sala, o murmúrio da madeira quente, notas de bossa nova e folk criam um refúgio cosmopolita, familiar e descontraído — da primeira lasca em lata artesanal ao último cálice de vinho do Pico.
+            </p>
+          </div>
+
+          <div class="philosophy-pillars">
+            <div class="pillar">
+              <span class="pillar-num">I</span>
+              <h3 data-i18n="pillar_1_title">Produto Atlântico</h3>
+              <p data-i18n="pillar_1_desc">Atum fresco pescado à linha, lapas, cracas e carne açoriana de pastagem livre.</p>
+            </div>
+            <div class="pillar">
+              <span class="pillar-num">II</span>
+              <h3 data-i18n="pillar_2_title">Alguidar Diário</h3>
+              <p data-i18n="pillar_2_desc">Alcatra Regional cozinhada lentamente em vinho tinto e especiarias todos os dias da semana.</p>
+            </div>
+            <div class="pillar">
+              <span class="pillar-num">III</span>
+              <h3 data-i18n="pillar_3_title">Garrafeira Vulcânica</h3>
+              <p data-i18n="pillar_3_desc">Curadoria de brancos minerais e tintos do Pico e Graciosa ao lado de grandes casas do continente.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE MENU / A CARTA -->
+    <section class="menu-section" id="carta">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <span class="section-eyebrow" data-i18n="menu_eyebrow">02 · A CARTA</span>
+            <h2 class="section-title" data-i18n="menu_title">Da partilha ao alguidar</h2>
+          </div>
+          <p class="section-subtitle" data-i18n="menu_subtitle">
+            Pratos pensados para a mesa demorada: petiscos para começar ao centro, clássicos atlânticos executados no ponto exato e doçaria conventual da ilha.
+          </p>
+        </div>
+
+        <!-- Architectural Straight-Edged Filter Tabs -->
+        <div class="menu-tabs" role="tablist" aria-label="Secções da carta">
+          <button type="button" class="menu-tab is-active" role="tab" aria-selected="true" data-menu-tab="petiscos" data-i18n="tab_petiscos">Petiscos &amp; Mar</button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-menu-tab="principais" data-i18n="tab_mains">Pratos Principais</button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-menu-tab="sobremesas" data-i18n="tab_desserts">Sobremesas</button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-menu-tab="vinhos" data-i18n="tab_wines">Vinhos &amp; Bebidas</button>
+        </div>
+
+        <!-- Menu Panels -->
+        <div class="menu-panels">
+          <!-- PETISCOS -->
+          <div class="menu-panel is-active" id="panel-petiscos" role="tabpanel">
+            <div class="menu-grid">
+              <article class="menu-item">
+                <div class="menu-item-head">
+                  <h3 data-i18n="m_lascas_t">Lascas da Casa em Lata Artesanal</h3>
+                  <span class="menu-tag" data-i18n="tag_signature">Assinatura</span>
+                </div>
+                <p data-i18n="m_lascas_d">Peles de batata estaladiças servidas em latas de conserva fabricadas manualmente na ilha.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-head">
+                  <h3 data-i18n="m_lapas_t">Lapas Grelhadas dos Açores</h3>
+                  <span class="menu-tag" data-i18n="tag_ocean">Atlântico</span>
+                </div>
+                <p data-i18n="m_lapas_d">Na chapa com manteiga de alho, salsa fresca, malagueta suave e limão.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-head">
+                  <h3 data-i18n="m_cracas_t">Cracas &amp; Amêijoas de Santo Cristo</h3>
+                </div>
+                <p data-i18n="m_cracas_d">Marisco puro da costa açoriana, servido ao natural ou em molho aromático de coentros.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-head">
+                  <h3 data-i18n="m_croquete_t">Croquetes de Alcatra &amp; Bolinhas de Alheira</h3>
+                </div>
+                <p data-i18n="m_croquete_d">Releitura moderna dos sabores tradicionais em formato de petisco crocante e suculento.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-head">
+                  <h3 data-i18n="m_polvo_t">Salada de Polvo &amp; Sopa de Peixe</h3>
+                </div>
+                <p data-i18n="m_polvo_d">Polvo tenro em vinagrete de azeite e pimento; caldo rico de peixe fresco de rocha.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-head">
+                  <h3 data-i18n="m_tabua_t">Tábua de Queijos e Enchidos das Ilhas</h3>
+                </div>
+                <p data-i18n="m_tabua_d">Queijo curado de São Jorge e Terceira, morcela regional frita e pão rústico.</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- PRINCIPAIS -->
+          <div class="menu-panel" id="panel-principais" role="tabpanel">
+            <div class="menu-grid">
+              <article class="menu-item">
+                <div class="menu-item-head">
+                  <h3 data-i18n="m_atum_t">Bife de Atum Grelhado</h3>
+                  <span class="menu-tag" data-i18n="tag_classic">Clássico</span>
+                </div>
+                <p data-i18n="m_atum_d">Lombo alto de atum atlântico selado na perfeição, suculento no centro, servido com acompanhamentos da época.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-head">
+                  <h3 data-i18n="m_alcatra_t">Alcatra Regional da Terceira</h3>
+                  <span class="menu-tag" data-i18n="tag_terceira">Património</span>
+                </div>
+                <p data-i18n="m_alcatra_d">Perna de vaca estufada lentamente em alguidar de barro vidrado com vinho tinto, alho, pimenta da jamaica e toucinho — disponível todos os dias.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-head">
+                  <h3 data-i18n="m_miolo_t">Miolo de Alcatra &amp; Filé Mignon</h3>
+                </div>
+                <p data-i18n="m_miolo_d">Cortes nobres de novilho dos Açores grelhados no ponto, reconhecidos pela maciez excecional.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-head">
+                  <h3 data-i18n="m_prego_t">Prego às Tias &amp; Prego de Picanha</h3>
+                </div>
+                <p data-i18n="m_prego_d">A nossa abordagem gourmet ao clássico prego português, com carne maturada e molho da casa.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-head">
+                  <h3 data-i18n="m_camarao_t">Camarão às Tias &amp; Pica-Pau</h3>
+                </div>
+                <p data-i18n="m_camarao_d">Salteados aromáticos para partilhar com o pão molhado no molho rico de alho e vinho.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-head">
+                  <h3 data-i18n="m_massa_t">Massa de Camarão ou Amêijoa</h3>
+                </div>
+                <p data-i18n="m_massa_d">Receita reconfortante com marisco fresco, tomate maduro e ervas da horta.</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- SOBREMESAS -->
+          <div class="menu-panel" id="panel-sobremesas" role="tabpanel">
+            <div class="menu-grid">
+              <article class="menu-item">
+                <div class="menu-item-head">
+                  <h3 data-i18n="m_amelia_t">Tarte de Queijada Dona Amélia</h3>
+                  <span class="menu-tag" data-i18n="tag_terceira">Terceira</span>
+                </div>
+                <p data-i18n="m_amelia_d">A emblemática receita conventual terceirense com mel de cana, canela e especiarias, servida em versão tarte artesanal.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-head">
+                  <h3 data-i18n="m_vinagre_t">Doce de Vinagre</h3>
+                </div>
+                <p data-i18n="m_vinagre_d">Sobremesa tradicional açoriana de textura sedosa e equilíbrio doce-ácido surpreendente.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-head">
+                  <h3 data-i18n="m_mousse_t">Mousse de Chocolate Negro &amp; Tarte de Amêndoa</h3>
+                </div>
+                <p data-i18n="m_mousse_d">Clássicos caseiros preparados diariamente na cozinha para fechar a refeição.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-head">
+                  <h3 data-i18n="m_ananas_t">Ananás dos Açores</h3>
+                </div>
+                <p data-i18n="m_ananas_d">Fresco, aromático e naturalmente doce, cultivado em estufas tradicionais de vidro.</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- VINHOS -->
+          <div class="menu-panel" id="panel-vinhos" role="tabpanel">
+            <div class="menu-grid">
+              <article class="menu-item">
+                <div class="menu-item-head">
+                  <h3 data-i18n="m_pico_t">Brancos Vulcânicos do Pico &amp; Graciosa</h3>
+                  <span class="menu-tag" data-i18n="tag_cellar">Garrafeira</span>
+                </div>
+                <p data-i18n="m_pico_d">Castas Arinto dos Açores, Verdelho e Terrantez do Pico de salinidade atlântica vibrante.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-head">
+                  <h3 data-i18n="m_continent_t">Tintos do Douro, Alentejo &amp; Bairrada</h3>
+                </div>
+                <p data-i18n="m_continent_d">Seleção de produtores independentes pensada para escoltar a alcatra e os cortes grelhados.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-head">
+                  <h3 data-i18n="m_sangria_t">Sangria de Vinho Tinto da Casa</h3>
+                </div>
+                <p data-i18n="m_sangria_d">Preparada no momento com fruta fresca da estação, especiarias e vinho regional.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-head">
+                  <h3 data-i18n="m_beer_t">Cerveja Especial &amp; Gins Botânicos</h3>
+                </div>
+                <p data-i18n="m_beer_d">A cerveja icónica dos Açores bem fresca e carta de digestivos portugueses.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-footnote">
+          <span data-i18n="menu_note">Carta sazonal sujeita à disponibilidade do mar e da terra. Opções de meia-dose disponíveis mediante pedido.</span>
+          <span class="mono-tag">€€ – €€€</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CULINARY GALLERY / SHOWCASE -->
+    <section class="gallery-section" id="galeria">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <span class="section-eyebrow" data-i18n="gal_eyebrow">03 · MESA &amp; SALA</span>
+            <h2 class="section-title" data-i18n="gal_title">Ícones da nossa cozinha</h2>
+          </div>
+          <button type="button" class="btn btn-outline-light studio-trigger" data-open-studio="true" data-i18n="gal_manage_btn">
+            Personalizar Fotografias
+          </button>
+        </div>
+
+        <div class="gallery-dual-grid">
+          <figure class="editorial-frame frame-landscape" data-media-slot="dish_tuna">
+            <img src="assets/bife-atum.jpg" alt="Bife de Atum grelhado da Tasca das Tias" data-slot-img="dish_tuna" />
+            <button type="button" class="frame-edit-overlay" data-open-slot="dish_tuna" aria-label="Alterar foto Bife de Atum">
+              <span data-i18n="edit_photo_hint">Alterar Foto</span>
+            </button>
+            <figcaption class="frame-caption dark-caption">
+              <span class="caption-index">03</span>
+              <span data-slot-caption="dish_tuna" data-i18n="caption_tuna">Bife de Atum — selado no exterior, tenro e suculento no centro.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="editorial-frame frame-landscape" data-media-slot="dish_alcatra">
+            <img src="assets/alcatra-barro.jpg" alt="Alcatra Regional da Terceira servida em alguidar de barro" data-slot-img="dish_alcatra" />
+            <button type="button" class="frame-edit-overlay" data-open-slot="dish_alcatra" aria-label="Alterar foto Alcatra Regional">
+              <span data-i18n="edit_photo_hint">Alterar Foto</span>
+            </button>
+            <figcaption class="frame-caption dark-caption">
+              <span class="caption-index">04</span>
+              <span data-slot-caption="dish_alcatra" data-i18n="caption_alcatra">Alcatra da Terceira — cozinhada lentamente em barro vidrado, todos os dias.</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Dynamic Extra Gallery Grid (populated when user uploads additional photos in the Mask) -->
+        <div class="extra-gallery-grid hidden" id="extraGalleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- CURATED REVIEWS / BEST OF TRIPADVISOR & GUIDES -->
+    <section class="reviews-section" id="elogios">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <span class="section-eyebrow" data-i18n="rev_eyebrow">04 · RECONHECIMENTO &amp; CRÍTICA</span>
+            <h2 class="section-title" data-i18n="rev_title">As melhores palavras à nossa mesa</h2>
+          </div>
+          <a href="https://www.tripadvisor.com/Restaurant_Review-g189137-d7058933-Reviews-Tasca_Das_Tias-Angra_do_Heroismo_Terceira_Azores.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline" data-i18n="rev_tripadvisor_link">
+            Ver no TripAdvisor ↗
+          </a>
+        </div>
+
+        <!-- Prestige Summary Strip -->
+        <div class="accolades-bar">
+          <div class="accolade-item">
+            <span class="accolade-score">4.9 / 5</span>
+            <span class="accolade-source">Restaurant Guru · #2 Angra</span>
+          </div>
+          <div class="accolade-item">
+            <span class="accolade-score">4 / 5</span>
+            <span class="accolade-source">Petit Futé · Recommandé 2026</span>
+          </div>
+          <div class="accolade-item">
+            <span class="accolade-score" data-i18n="acc_repsol">Recomendado</span>
+            <span class="accolade-source">Guía Repsol Portugal</span>
+          </div>
+          <div class="accolade-item">
+            <span class="accolade-score">4.2 / 5</span>
+            <span class="accolade-source">Google &amp; TripAdvisor · +5.500 opiniões</span>
+          </div>
+        </div>
+
+        <!-- Selected Top Reviews Only -->
+        <div class="reviews-grid">
+          <blockquote class="review-card">
+            <div class="review-stars">★★★★★ · GUÍA REPSOL</div>
+            <p class="review-quote" data-i18n="rev_1_quote">
+              “O renomado bife de atum, suculento e cheio de sabor, com o ponto irrepreensível, não fica atrás da carne do filé mignon.”
+            </p>
+            <footer class="review-meta">
+              <span class="review-author">Guía Repsol</span>
+              <span class="review-context" data-i18n="rev_1_ctx">Guia Gastronómico</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="review-card">
+            <div class="review-stars">★★★★★ · WANDERLOG / TRIPADVISOR</div>
+            <p class="review-quote" data-i18n="rev_2_quote">
+              “Alcatra, talvez a melhor de todas que comemos, e o próprio ambiente familiar aliado à boa disposição, boa comida e boa bebida não se encontra em todo lado.”
+            </p>
+            <footer class="review-meta">
+              <span class="review-author" data-i18n="rev_2_author">Visitante Verificado</span>
+              <span class="review-context" data-i18n="rev_2_ctx">Avaliação 5 Estrelas</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="review-card">
+            <div class="review-stars">★★★★★ · PETIT FUTÉ 2026</div>
+            <p class="review-quote" data-i18n="rev_3_quote">
+              “Uma das melhores mesas da Terceira. O bife de atum é simplesmente divinal, as carnes tenras e suculentas, com um ambiente moderno e acolhedor.”
+            </p>
+            <footer class="review-meta">
+              <span class="review-author">Petit Futé</span>
+              <span class="review-context" data-i18n="rev_3_ctx">Seleção Recomendada</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="review-card">
+            <div class="review-stars">★★★★★ · RANDOMTRIP &amp; VIAJANTES</div>
+            <p class="review-quote" data-i18n="rev_4_quote">
+              “Um dos nossos lugares favoritos para jantar em Angra. Pratos deliciosos, equipa atenciosa e uma tasca moderna com alma histórica.”
+            </p>
+            <footer class="review-meta">
+              <span class="review-author">RandomTrip</span>
+              <span class="review-context" data-i18n="rev_4_ctx">Crónica de Viagem</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISIT & RESERVATIONS -->
+    <section class="visit-section" id="reservas">
+      <div class="container visit-grid">
+        <div class="visit-info">
+          <span class="section-eyebrow" data-i18n="visit_eyebrow">05 · VISITE-NOS &amp; RESERVAS</span>
+          <h2 class="section-title" data-i18n="visit_title">À sua espera na Rua de São João</h2>
+          <p class="visit-note" data-i18n="visit_note">
+            A nossa sala é acolhedora e enche rapidamente ao almoço e ao jantar. Recomendamos reserva antecipada por telefone para garantir a sua mesa.
+          </p>
+
+          <div class="contact-matrix">
+            <div class="contact-row">
+              <span class="contact-label" data-i18n="lbl_address">MORADA</span>
+              <div class="contact-val">
+                Rua de São João, 117<br />
+                9700-191 Angra do Heroísmo<br />
+                Ilha Terceira · Açores, Portugal
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-label" data-i18n="lbl_hours">HORÁRIO</span>
+              <div class="contact-val" data-i18n="val_hours">
+                Todos os dias · 12:00 – 00:00<br />
+                <span class="muted-small" data-i18n="val_kitchen">Cozinha contínua até às 23:00</span>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-label" data-i18n="lbl_phone">TELEFONE</span>
+              <div class="contact-val">
+                <a href="tel:+351295628062" class="text-link">+351 295 628 062</a>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-label">EMAIL &amp; SOCIAL</span>
+              <div class="contact-val">
+                <a href="mailto:tascadastias@gmail.com" class="text-link contact-link">
+                  <svg class="contact-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                  tascadastias@gmail.com
+                </a>
+                <a href="https://www.instagram.com/tascadastias/" target="_blank" rel="noopener noreferrer" class="text-link contact-link">
+                  <svg class="contact-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                  </svg>
+                  @tascadastias
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="visit-card">
+          <div class="visit-card-inner">
+            <h3 data-i18n="reserve_box_title">Reservar Mesa</h3>
+            <p data-i18n="reserve_box_desc">
+              Para grupos, jantares especiais ou confirmação imediata no próprio dia, ligue diretamente para a nossa equipa de sala.
+            </p>
+            <div class="visit-card-actions">
+              <a href="tel:+351295628062" class="btn btn-primary w-full" data-i18n="btn_call_now">Ligar · +351 295 628 062</a>
+              <a href="https://maps.google.com/?q=Tasca+das+Tias+Rua+de+Sao+Joao+117+Angra+do+Heroismo" target="_blank" rel="noopener noreferrer" class="btn btn-outline w-full" data-i18n="btn_maps">Abrir no Google Maps ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ARCHITECTURAL FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div id="footerLogoContainer">
+          <span class="footer-wordmark" id="footerDefaultMark">TASCA <em>das</em> TIAS</span>
+          <img id="footerCustomLogoImg" class="custom-logo-img footer-logo-img hidden" alt="Tasca das Tias Logo" />
+        </div>
+        <p class="footer-tagline" data-i18n="footer_tagline">
+          Tradição açoriana e alma de tasca contemporânea em Angra do Heroísmo.
+        </p>
+      </div>
+
+      <div class="footer-meta">
+        <button type="button" class="footer-studio-btn studio-trigger" data-open-studio="true" data-i18n="footer_studio_link">
+          Abrir Máscara de Fotos &amp; Logótipo
+        </button>
+        <span class="footer-copy">© <span id="currentYear"></span> Tasca das Tias · Angra do Heroísmo</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       MEDIA & LOGO MANAGEMENT MASK ("Máscara de Edição")
+       Allows the owner to upload custom Logo & Photos anytime,
+       saved persistently in IndexedDB + Backup JSON export.
+  ========================================================== -->
+  <div class="studio-backdrop" id="studioModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="studioTitle">
+    <div class="studio-panel">
+      <div class="studio-header">
+        <div>
+          <span class="mono-tag" data-i18n="studio_tag">MÁSCARA DE EDIÇÃO · LOCAL STORAGE</span>
+          <h2 id="studioTitle" data-i18n="studio_title">Inserir Fotografias &amp; Logótipo</h2>
+        </div>
+        <button type="button" class="studio-close" id="closeStudioBtn" aria-label="Fechar">✕</button>
+      </div>
+
+      <div class="studio-body">
+        <p class="studio-intro" data-i18n="studio_intro">
+          Carregue o seu logótipo e as fotografias do restaurante diretamente do computador ou telemóvel. As alterações ficam guardadas automaticamente no navegador e atualizam a página em tempo real.
+        </p>
+
+        <!-- 1. LOGO SECTION -->
+        <section class="studio-block">
+          <div class="studio-block-head">
+            <h3 data-i18n="studio_logo_title">00 · Logótipo da Marca</h3>
+            <button type="button" class="btn-text-danger" id="resetLogoBtn" data-i18n="studio_reset_logo">Repor tipografia original</button>
+          </div>
+
+          <div class="logo-editor-grid">
+            <div class="dropzone" id="logoDropzone" data-slot="logo">
+              <input type="file" id="logoFileInput" accept="image/*" hidden />
+              <div class="logo-preview-box" id="logoPreviewBox">
+                <span class="dropzone-placeholder" data-i18n="studio_logo_drop">Clique ou arraste o ficheiro do logótipo (PNG, SVG, JPG)</span>
+                <img id="studioLogoPreview" class="hidden" alt="Pré-visualização do logótipo" />
+              </div>
+            </div>
+
+            <div class="logo-controls">
+              <label class="control-label">
+                <span data-i18n="studio_logo_height">Altura no cabeçalho (<strong id="logoHeightVal">44</strong>px)</span>
+                <input type="range" id="logoHeightRange" min="28" max="76" value="44" />
+              </label>
+
+              <label class="checkbox-row">
+                <input type="checkbox" id="logoInvertFooter" />
+                <span data-i18n="studio_logo_invert">Inverter cores do logótipo no rodapé escuro</span>
+              </label>
+
+              <button type="button" class="btn btn-outline-sm" id="pickLogoBtn" data-i18n="studio_choose_file">Escolher Ficheiro</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. MAIN EDITORIAL PHOTO SLOTS -->
+        <section class="studio-block">
+          <div class="studio-block-head">
+            <h3 data-i18n="studio_photos_title">01–04 · Fotografias Principais do Site</h3>
+            <span class="mono-tag" data-i18n="studio_photos_hint">Clique numa moldura para substituir</span>
+          </div>
+
+          <div class="slots-grid" id="slotsGrid">
+            <!-- Populated cleanly via JS for slots: hero, philosophy, dish_tuna, dish_alcatra -->
+          </div>
+        </section>
+
+        <!-- 3. EXTRA GALLERY PHOTOS -->
+        <section class="studio-block">
+          <div class="studio-block-head">
+            <h3 data-i18n="studio_extra_title">05 · Galeria Adicional (Opcional)</h3>
+            <button type="button" class="btn btn-outline-sm" id="addExtraPhotoBtn" data-i18n="studio_add_photo">+ Adicionar Fotografia</button>
+            <input type="file" id="extraPhotoInput" accept="image/*" multiple hidden />
+          </div>
+          <div class="extra-slots-list" id="extraSlotsList">
+            <p class="empty-extra-msg" id="emptyExtraMsg" data-i18n="studio_no_extra">
+              Nenhuma fotografia adicional carregada. Pode adicionar até 6 fotografias extras da sala, equipa ou pratos.
+            </p>
+          </div>
+        </section>
+      </div>
+
+      <div class="studio-footer">
+        <div class="studio-footer-left">
+          <button type="button" class="btn btn-outline-sm" id="exportBackupBtn" data-i18n="studio_export">Exportar Backup (.json)</button>
+          <button type="button" class="btn btn-outline-sm" id="importBackupBtn" data-i18n="studio_import">Importar Backup</button>
+          <input type="file" id="importBackupInput" accept="application/json" hidden />
+          <button type="button" class="btn-text-danger" id="resetAllMediaBtn" data-i18n="studio_reset_all">Repor tudo de origem</button>
+        </div>
+        <button type="button" class="btn btn-primary" id="doneStudioBtn" data-i18n="studio_done">Concluir &amp; Ver Site</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+
+  <!-- =========================================================
+       PASSWORD MODAL FOR CUSTOMIZATION ACCESS
+  ========================================================== -->
+  <div class="password-backdrop" id="passwordModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="passwordTitle">
+    <div class="password-panel">
+      <div class="password-header">
+        <h2 id="passwordTitle" data-i18n="password_title">Acesso à Personalização</h2>
+        <button type="button" class="password-close" id="closePasswordBtn" aria-label="Fechar">✕</button>
+      </div>
+      <div class="password-body">
+        <p class="password-intro" data-i18n="password_intro">Introduza a palavra-passe para aceder ao modo de personalização.</p>
+        <div class="password-form">
+          <label for="passwordInput" class="visually-hidden" data-i18n="password_label">Palavra-passe</label>
+          <input type="password" id="passwordInput" class="password-input" placeholder="Palavra-passe" autocomplete="off" />
+          <div class="password-error hidden" id="passwordError" data-i18n="password_error">Palavra-passe incorreta. Tente novamente.</div>
+        </div>
+        <button type="button" class="btn btn-primary w-full" id="submitPasswordBtn" data-i18n="password_submit">Entrar</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
